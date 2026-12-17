@@ -2101,7 +2101,7 @@ impl Default for MenyooConfig {
             lock_cash: false,
             lock_wallet: false,
             lock_buckme: false,
-            waypoint_key_vk: 0x75, // VK_F6
+            waypoint_key_vk: 0x21, // VK_F6
             keep_protag_on_saved_npc_outfit: true,
             free_purchases: false,
             disable_afk_cam: false,
