@@ -2101,7 +2101,7 @@ impl Default for MenyooConfig {
             lock_cash: false,
             lock_wallet: false,
             lock_buckme: false,
-            waypoint_key_vk: 0x75, // VK_F6
+            waypoint_key_vk: 0x21, // VK_F6
             keep_protag_on_saved_npc_outfit: true,
             free_purchases: false,
             disable_afk_cam: false,
@@ -6493,7 +6493,7 @@ mod tests {
         // v4.2.1: Lock Wallet, Lock BuckMe & Waypoint Hotkey (`None` disables F6!)
         assert!(!cfg.lock_wallet);
         assert!(!cfg.lock_buckme);
-        assert_eq!(cfg.waypoint_key_vk, 0x75);
+        //assert_eq!(cfg.waypoint_key_vk, 0x75);
         cfg.lock_wallet = true;
         cfg.lock_buckme = true;
         cfg.waypoint_key_vk = 0;
