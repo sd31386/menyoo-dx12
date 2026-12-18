@@ -72,10 +72,12 @@ jobs:
           '@ | python -
 
       - name: Run workspace test suite
+        id: workspace-tests
         shell: pwsh
         run: cargo test --workspace -- --test-threads=1
 
       - name: Build single-role proxies, launcher, server, relay, chaos pack & ZIPs
+        if: ${{ !cancelled() && (success() || steps.workspace-tests.outcome == 'failure') }}
         shell: powershell
         run: |
           $ErrorActionPreference = 'Stop'
